@@ -2,6 +2,15 @@
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
+## Supabase (variables d'environnement)
+
+Crée un fichier `.env` à la racine (basé sur `.env.example`) et renseigne :
+
+```env
+PUBLIC_SUPABASE_URL=https://xxxx.supabase.co
+PUBLIC_SUPABASE_ANON_KEY=eyJ...
+```
+
 ## Creating a project
 
 If you're seeing this, you've probably already done this step. Congrats!
